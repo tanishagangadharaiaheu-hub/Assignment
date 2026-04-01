@@ -125,7 +125,6 @@ async function testRealUrls() {
   ];
 
   const results = await fetchWithConcurrency(urls, 2);
-  console.log(results);
   assert(results[0]?.data?.id === 1, 'Real JSON body returned (id on object)');
   assert(results[1]?.data?.id === 2, 'Real JSON body returned (id on object)');
   assert(results[2]?.data?.id === 3, 'Real JSON body returned (id on object)');

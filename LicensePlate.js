@@ -28,4 +28,3 @@ function getNthPlate(n) {
     return digits + letters;
   }
   
-console.log(getNthPlate(3600000));  
